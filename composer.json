@@ -1,0 +1,42 @@
+{
+  "name": "pdfsub/pdfsub-php",
+  "description": "Official PHP SDK for the PDFSub API",
+  "type": "library",
+  "license": "Apache-2.0",
+  "homepage": "https://pdfsub.com/api/docs/sdks/php",
+  "keywords": ["pdf", "html-to-pdf", "html-to-image", "pdfsub", "api", "sdk"],
+  "authors": [
+    {
+      "name": "PDFSub",
+      "homepage": "https://pdfsub.com/dashboard/support"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/pdfsub/pdfsub-php-sdk/issues",
+    "source": "https://github.com/pdfsub/pdfsub-php-sdk",
+    "docs": "https://pdfsub.com/api/docs/sdks/php"
+  },
+  "require": {
+    "php": ">=8.1",
+    "guzzlehttp/guzzle": "^7.5",
+    "psr/http-client": "^1.0",
+    "psr/http-message": "^1.0 || ^2.0",
+    "ramsey/uuid": "^4.7"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0",
+    "phpstan/phpstan": "^1.10"
+  },
+  "autoload": {
+    "psr-4": {
+      "PDFSub\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "PDFSub\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
